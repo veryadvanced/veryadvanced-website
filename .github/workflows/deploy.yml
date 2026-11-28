@@ -1,0 +1,18 @@
+name: Deploy veryadvanced.net
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency: { group: deploy, cancel-in-progress: true }
+permissions: { contents: read }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy site/ to Cloudflare Pages (project veryadvanced)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: b8a5c15aa14aa8429631c65f165c7457
+          command: pages deploy site --project-name=veryadvanced --branch=main --commit-dirty=true
