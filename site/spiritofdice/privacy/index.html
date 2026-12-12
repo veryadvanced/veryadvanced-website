@@ -8,7 +8,7 @@
 <main>
 <article class="doc">
 <p class="eyebrow">Spirit of Dice</p><h1>Privacy Policy</h1>
-<p class="meta">Effective November 16, 2026 (updated for required Google Play Games sign-in and cloud saves) · Applies to the Spirit of Dice app for Android (package net.veryadvanced.spiritofdice), published by Very Advanced.</p>
+<p class="meta">Effective December 12, 2026 (adds the iPhone version) · Applies to the Spirit of Dice app for Android (package net.veryadvanced.spiritofdice) and for iPhone (bundle net.veryadvanced.spiritofdice), published by Very Advanced.</p>
 <p>This policy explains what information Spirit of Dice ("the app") handles and how. In short: <b>you play signed in with your Google Play Games account, your game progress is saved on our game server with that account (a copy stays on your phone), a small game server handles mail, invites, chat, guilds and the Arena using a random game id and the name you choose (you can delete all of it in Settings &gt; Account &gt; Delete account), payments are handled by Google Play, and the app shows ads from Google AdMob, which collects some device data as described below.</b></p>
 <h2>Information we collect</h2>
 <p>We (Very Advanced) do not sell personal information. The app has no separate sign-up: you sign in with your Google Play Games account (see below), and your game progress is saved on our game server so you can keep playing on another phone. The app does not send your contacts or precise location to us.</p>
@@ -25,6 +25,7 @@
 <li><b>Google Play Games:</b> a one-way hash of your Play Games player ID, linked to your random game id, and the date you first signed in (see "Google Play Games sign-in" below).</li>
 <li><b>Cloud save:</b> your full game progress (your Summoner name, Dicers, items, currencies, settings and story progress, the same data the app keeps on your phone), its version number, when it was saved and a hash identifying the phone that saved it. When a save shows more gems or Summon tickets than play and server rewards allow, the server refuses it and records a fair-play strike.</li>
 <li><b>Fair play:</b> a one-way hash of your device's Android ID (so each phone completes only one invite); whether the device looks like an emulator or uses an auto-clicker (to stop reward farming); a record of game results the server refused because the game could not have produced them; and, in the Play Store app, Google Play Integrity results about once a day (whether this is the genuine app from Google Play, whether the device passes Google's integrity checks, and whether the app was installed from Google Play). These are used only to keep rankings, matchmaking and rewards fair.</li>
+<li><b>Bug reports:</b> when you send a report from Settings &gt; Help &gt; Report a bug, the text you write, its type, your game id and Summoner name, the game version, your phone model, screen size and the screen you were on, your team and gem count, and the last errors the app caught. If you tick <i>Attach a speed and error log</i>, the report also carries the app's diagnostic log of the last few minutes: which screens you opened, how smoothly each ran (frames per second, freezes, video stalls, memory use) and any errors. The log is kept only on your phone, in memory, until you choose to send it; it holds no messages, contacts or location. Reports and logs are used only to find and fix problems; the server keeps the newest 300 logs.</li>
 </ul>
 <p>The server does not store your real name, email address, contacts, precise location or payment card details. To have your server data deleted, see <a href="#delete">Delete your data</a> below.</p>
 <h2>Google Play Games sign-in</h2>
@@ -40,6 +41,16 @@
 <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before personalised ads are shown, using Google's consent form. You can change your choice at any time in Settings &gt; Ad privacy choices. Anywhere, you can reset or delete your advertising ID or opt out of personalised ads in Android Settings &gt; Privacy &gt; Ads (on some phones: Google &gt; Ads). Buying "No Ads" (or reaching VIP 3) removes ads from the game entirely.</p>
 <h2>Fonts and other network use</h2>
 <p>When the app starts, it may download its text fonts from Google Fonts (fonts.googleapis.com and fonts.gstatic.com). As with any web request, Google receives your device's IP address and basic browser information to deliver the files (see the <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts privacy FAQ</a>). Apart from Google Play Billing, Google Play Games sign-in, Google AdMob, Google Fonts and our game server (above), the app makes no network requests that carry information about you.</p>
+<h2>iPhone version (App Store)</h2>
+<p>On iPhone, Spirit of Dice works the same way, with Apple's services in place of Google's:</p>
+<ul>
+<li><b>Sign-in with Game Center.</b> The app asks Game Center for your player ID and a signature that proves it. Our game server checks that signature with Apple's public key and keeps only a one-way hash of the player ID, linked to your random game id. It does not store the player ID itself, your Game Center name or picture, your Apple Account or your email address.</li>
+<li><b>In-app purchases through the App Store.</b> Apple processes the payment; we never see your card or bank details. For each purchase the app sends our game server Apple's signed record of it (transaction id, original transaction id, product, dates and whether it was a test purchase), and the server checks Apple's signature before the item is delivered. The app gives Apple an account token made from your random game id, so a purchase can be matched to your game account. Subscriptions are managed and cancelled in Settings &gt; your name &gt; Subscriptions.</li>
+<li><b>No ads.</b> The iPhone version shows no ads and contains no advertising SDK. It does not track you across apps and websites owned by other companies.</li>
+<li><b>Device id.</b> The app makes a random id the first time it starts and keeps it in the iPhone's Keychain; the game server receives only a one-way hash of it, used for fair play and to keep one session per account.</li>
+<li><b>No Google services</b> other than the text fonts described below. Play Integrity is not used on iPhone.</li>
+<li><b>Reminders</b> are local notifications scheduled on your iPhone, only if you allow notifications.</li>
+</ul>
 <h2>Children</h2>
 <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has used the app, you can delete all of its data by uninstalling it.</p>
 <h2 id="delete">Delete your account and data</h2>
